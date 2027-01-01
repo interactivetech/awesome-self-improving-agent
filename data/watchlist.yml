@@ -68,3 +68,7 @@ watchlist:
     paper: "https://arxiv.org/abs/2606.27492"
     reason: "Track maturity/completeness of the public research preview."
     last_checked: "2026-09-16"
+  - name: "MixUA"
+    paper: "https://arxiv.org/abs/2611.10439"
+    reason: "November 2026 memory method that distills user-agent trajectories into lessons scoped to a user-agent pair, user, agent, or everyone; no public code released yet."
+    last_checked: "2027-01-01"
