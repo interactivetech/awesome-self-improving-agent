@@ -59,6 +59,7 @@ We track methods across:
 | **Living-Harness** | [Living-Harness Is an Interactive-Agent Evolver](https://arxiv.org/abs/2607.26598) | arXiv 2026 | Harness / interactive agent | `paper-only` |
 | **QueenBee Planner** | [QueenBee Planner: Skill-Evolving Communication Topologies for Token-Efficient LLM Multi-Agent Systems](https://arxiv.org/abs/2606.27492) | arXiv 2026 | Skills + communication topology | `preview` |
 | **AlgoEvo** | [AlgoEvo: Self-Evolving Agentic Search for Automated Algorithm Discovery](https://arxiv.org/abs/2609.15820) | arXiv 2026 | Reusable design skills + hierarchical experience | `paper-only` |
+| **MixUA** | [Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction](https://arxiv.org/abs/2611.10439) | arXiv 2026 | Scoped experience memory (user-agent pair, user, agent, global) | `paper-only` |
 
 > Dream-RSI has an official author repository and project materials, but its repository currently states that the full codebase and reproduction scripts are still being prepared, so it remains `preview`. MetaSkill-Evolve has a tracked third-party reproduction, but remains on the structured watchlist for an author-released implementation. Agentic Harness Engineering likewise has a tracked third-party implementation while we continue watching for an official release.
 
